@@ -1,4 +1,4 @@
-To submit a bug report, please fill out the following template and submit it as an issue with type = `bug`
+To submit a bug report, please fill out the following template and submit it as an issue with `type = bug`
 
 **Bug Description**
 
