@@ -1,6 +1,6 @@
 To submit a bug report, please fill out the following template and submit it as an issue with type = "bug"
 
-*Bug Description*
+**Bug Description**
 
 _Brief description of the bug and what can be done to reproduce it_
 
