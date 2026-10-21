@@ -5,6 +5,7 @@ _Brief description of the bug and what can be done to reproduce it_
 
 ### Browser
 _Chrome/Edge/Firefox_
+
 _Desktop or mobile_
 
 ### Screenshots
